@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal Claude Code files
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Generated
+*.log
+__pycache__/
+node_modules/

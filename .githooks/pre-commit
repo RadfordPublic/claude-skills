@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks the commit if gitleaks finds a secret, or if gitleaks is missing.
+exec gitleaks git --pre-commit --staged --redact --no-banner
